@@ -107,6 +107,7 @@ is found.
 `file/extract/extracted file/ImportantFile.docx` |	Recovered confidential document
 
 ## Repository Structure
+```
 .
 ├── docs/
 │   └── task-instructions.png
@@ -122,6 +123,7 @@ is found.
 │       └── extracted file/
 │           └── ImportantFile.docx
 └── README.md
+```
 
 ## What I Learned
 - Vulnerability advisories are operational documents. Reading CISA AA21-356A
